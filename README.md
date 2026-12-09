@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:1a1a2e&height=120&section=header&text=Tymur%20Novikov&fontSize=36&fontColor=e2e8f0&fontAlignY=65&desc=Data%20Science%20%C2%B7%20ML%20%26%20LLMs%20%C2%B7%20Lisbon&descAlignY=85&descSize=14&descColor=94a3b8" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:1a1a2e&height=120&section=header&text=Tymur%20Novikov&fontSize=36&fontColor=e2e8f0&fontAlignY=65&desc=Data%20Science%20%C2%B7%20ML%20and%20LLMs%20%C2%B7%20Lisbon&descAlignY=85&descSize=14&descColor=94a3b8" width="100%"/>
 </div>
 <br/>
 
@@ -32,7 +32,7 @@ profile = {
 
 ## experience
 
-**Business & Data Analyst Intern** · Uniplaces, Lisbon · Sep – Oct 2026
+**Business & Data Analyst Intern** · Uniplaces, Lisbon · Sep – Oct 2026<br>
 SQL / Metabase dashboards for B2B, Finance and Operations · found and fixed a revenue reporting error
 
 ---
@@ -90,7 +90,6 @@ SQL / Metabase dashboards for B2B, Finance and Operations · found and fixed a r
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=64748b)](https://www.linkedin.com/in/tymur-novikov-378902243/)
 
 </div>
-
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0f0f0f&height=80&section=footer" width="100%"/>
-</div>
+</div
