@@ -1,15 +1,15 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:1a1a2e&height=120&section=header&text=Tymur%20Novikov&fontSize=36&fontColor=e2e8f0&fontAlignY=65&desc=Data%20Science%20%C2%B7%20Nova%20IMS%2C%20Lisbon&descAlignY=85&descSize=14&descColor=94a3b8" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:1a1a2e&height=120&section=header&text=Tymur%20Novikov&fontSize=36&fontColor=e2e8f0&fontAlignY=65&desc=Data%20Science%20%C2%B7%20ML%20%26%20LLMs%20%C2%B7%20Lisbon&descAlignY=85&descSize=14&descColor=94a3b8" width="100%"/>
 </div>
 <br/>
 
 ```python
 profile = {
-    "studying":   "Data Science @ Nova IMS, Lisbon — 2nd year",
+    "studying":   "BSc Data Science @ Nova IMS, Lisbon — final year (Jun 2027)",
     "approach":   "baseline → evaluate → improve (repeat until it makes sense)",
-    "currently":  "seeking DS internship · building portfolio",
-    "next":       "Deep Learning · Text Mining · Capstone — fall 2026",
-    "goal":       "DS internship in Europe, summer–winter 2026",
+    "currently":  "researching LLM-generated synthetic data for low-resource NLP",
+    "learning":   "transformers · fine-tuning · MLOps",
+    "goal":       "ML / AI engineer role, then a master's in ML",
 }
 ```
 
@@ -19,11 +19,21 @@ profile = {
 
 | project | what it is | the honest finding |
 |---|---|---|
-| [**credit-card-fraud-detection**](https://github.com/Astronom2617/credit-card-fraud-detection) | imbalanced classification · 284k txn · 0.17% fraud | accuracy is meaningless here — PR-AUC is the only metric that matters |
-| [**rossmann-sales-forecasting**](https://github.com/Astronom2617/rossmann-sales-forecasting) | time series · 1M+ rows · 1115 stores | baseline (store+day mean) beat SARIMA — external features > autoregression |
-| [**moneylytics-telegram-bot**](https://github.com/Astronom2617/moneylytics-telegram-bot) | deployed telegram bot · expense tracking · NLP classifier | 116 samples · rule-based 0.89 · TF-IDF/LogReg 0.47 — data beats algorithms |
+| [**llm-synthetic-tweet-emotion**](https://github.com/Astronom2617/llm-synthetic-tweet-emotion) 🔬 *in progress* | can LLM-generated tweets help emotion classification when real labels are scarce? · TweetEval · 50 / 100 / 250 per class | EDA so far: optimism is only 9% of the data — accuracy would hide it, so macro-F1 it is |
+| [**credit-card-fraud-detection**](https://github.com/Astronom2617/credit-card-fraud-detection) | imbalanced classification · 284k txn · 0.17% fraud | RF + SMOTE + threshold tuning: recall 0.80, precision 0.76, PR-AUC 0.807 — accuracy is meaningless here |
+| [**rossmann-sales-forecasting**](https://github.com/Astronom2617/rossmann-sales-forecasting) | time series · 1M+ rows · 1115 stores | a simple baseline beat SARIMA; XGBoost with lag features then cut RMSE by ~50% |
+| [**moneylytics-telegram-bot**](https://github.com/Astronom2617/moneylytics-telegram-bot) | deployed Telegram Mini App · FastAPI + PostgreSQL + React · 149 users | 116 samples · rule-based 0.89 · TF-IDF/LogReg 0.47 — with little data, domain rules beat ML |
 
 > *I document the failures too. The baseline winning is usually the most interesting result.*
+
+**also building:** a multi-agent job-search framework on Claude Code, with a local web console and a permission system that keeps a human in the loop for risky agent actions *(private)*.
+
+---
+
+## experience
+
+**Business & Data Analyst Intern** · Uniplaces, Lisbon · Sep – Oct 2026
+SQL / Metabase dashboards for B2B, Finance and Operations · found and fixed a revenue reporting error
 
 ---
 
@@ -31,7 +41,7 @@ profile = {
 
 <div align="left">
 
-**data science**
+**ml & data science**
 ![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=64748b)
 ![pandas](https://img.shields.io/badge/pandas-0f172a?style=for-the-badge&logo=pandas&logoColor=64748b)
 ![NumPy](https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&logo=numpy&logoColor=64748b)
@@ -40,15 +50,23 @@ profile = {
 ![statsmodels](https://img.shields.io/badge/statsmodels-0f172a?style=for-the-badge&logo=python&logoColor=64748b)
 ![imbalanced-learn](https://img.shields.io/badge/imbalanced--learn-0f172a?style=for-the-badge&logo=python&logoColor=64748b)
 
-**visualization**
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0f172a?style=for-the-badge&logo=python&logoColor=64748b)
-![Seaborn](https://img.shields.io/badge/Seaborn-0f172a?style=for-the-badge&logo=python&logoColor=64748b)
+**llms & nlp**
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0f172a?style=for-the-badge&logo=huggingface&logoColor=64748b)
+![LangChain](https://img.shields.io/badge/LangChain-0f172a?style=for-the-badge&logo=langchain&logoColor=64748b)
+![Claude](https://img.shields.io/badge/Claude%20Agent%20SDK-0f172a?style=for-the-badge&logo=anthropic&logoColor=64748b)
 
-**databases & backend**
-![SQL](https://img.shields.io/badge/SQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=64748b)
+**backend & databases**
+![FastAPI](https://img.shields.io/badge/FastAPI-0f172a?style=for-the-badge&logo=fastapi&logoColor=64748b)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=64748b)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0f172a?style=for-the-badge&logo=sqlalchemy&logoColor=64748b)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0f172a?style=for-the-badge&logo=mongodb&logoColor=64748b)
 ![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=64748b)
+
+**bi & visualization**
+![Metabase](https://img.shields.io/badge/Metabase-0f172a?style=for-the-badge&logo=metabase&logoColor=64748b)
+![Power BI](https://img.shields.io/badge/Power%20BI-0f172a?style=for-the-badge&logo=powerbi&logoColor=64748b)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0f172a?style=for-the-badge&logo=python&logoColor=64748b)
+![Seaborn](https://img.shields.io/badge/Seaborn-0f172a?style=for-the-badge&logo=python&logoColor=64748b)
 
 **tools**
 ![aiogram](https://img.shields.io/badge/aiogram-0f172a?style=for-the-badge&logo=telegram&logoColor=64748b)
